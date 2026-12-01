@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/retry-pending/redispatch-implement.sh. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/retry-pending/redispatch-implement.sh. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Send an implement that died in an outage back through the router as its next attempt.
 #

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/find-duplicate-implement/find-duplicate-implement.sh. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/find-duplicate-implement/find-duplicate-implement.sh. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Is an implement for this issue already under way, so this router run should not start
 # another? Writes `has-open-pr=true|false` to GITHUB_OUTPUT.

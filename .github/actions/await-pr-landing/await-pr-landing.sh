@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/await-pr-landing/await-pr-landing.sh. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/await-pr-landing/await-pr-landing.sh. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Hold the implement slot until this issue's pull request merges, closes, or is handed to a
 # person, or until MAX_WAIT_MINUTES pass (FR-054). Always exits 0: the slot is released either
