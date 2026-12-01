@@ -1,4 +1,4 @@
-// Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/cleanup-artifacts/cleanup-artifacts.cjs. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+// Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/cleanup-artifacts/cleanup-artifacts.cjs. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 //
 // Delete the repository's artifacts past their retention window.
 //
