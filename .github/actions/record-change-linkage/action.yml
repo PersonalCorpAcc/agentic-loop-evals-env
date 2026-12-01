@@ -1,4 +1,4 @@
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/record-change-linkage/action.yml. Profile digest: ef6e64d90013. Update with workflows update --force; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/record-change-linkage/action.yml. Profile digest: f6684a01ee34. Update with software-factory update --force; consumer edits may be overwritten.
 name: Record change linkage
 description: >
   Post, or update, the App-authored issue comment that is the authoritative link between an
