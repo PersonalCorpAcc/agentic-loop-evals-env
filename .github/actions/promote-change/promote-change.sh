@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/promote-change/promote-change.sh. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/promote-change/promote-change.sh. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Move the changes that are ready one stage along the chain (FR-031).
 #

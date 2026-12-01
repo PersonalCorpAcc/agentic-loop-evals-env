@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/cli@0.5.1. Source: loops/actions/merge-gate/decide-auto-merge.sh. Profile digest: ef6e64d90013. Update with `workflows update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/merge-gate/decide-auto-merge.sh. Profile digest: f6684a01ee34. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Does a clean assessment of this pull request merge it, or does a person? Answered once,
 # beside the base it depends on, for the prompt, the merge step and the outcome line.
