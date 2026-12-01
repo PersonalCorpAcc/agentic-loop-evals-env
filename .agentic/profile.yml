@@ -1,0 +1,69 @@
+# A scratch consumer for the eval set (feature 007 X16), written by run-evals.mjs --prepare.
+# Nothing merges unattended: an eval's pull requests stay open for a person to read.
+version: 1
+name: loop-evals-env-promotion-opencode
+runners:
+  agent:
+    - ubuntu-24.04
+  slim:
+    - ubuntu-24.04
+  ci:
+    - ubuntu-24.04
+llm:
+  engine: opencode
+  provider: anthropic-compat
+  baseUrl: https://api.anthropic.com/v1
+  model: claude-sonnet-5
+  secret: ANTHROPIC_API_KEY
+bot:
+  appLogin: personalcorpacc-agentic-loop[bot]
+  gitIdentity: personalcorpacc-agentic-loop[bot]
+  appIdSecret: BOT_APP_ID
+  keySecret: BOT_PRIVATE_KEY
+memory:
+  enabled: false
+codegraph:
+  enabled: false
+stack:
+  - node-pnpm
+projects:
+  - path: .
+    stack: node-pnpm
+    label: app
+    install: pnpm install --frozen-lockfile
+    build: pnpm run build
+    test: pnpm run test
+branching:
+  strategy: env-promotion
+  cutFrom: dev
+  chain:
+    - dev
+    - test
+    - main
+  mergeMethod: merge
+  closeIssueOn: main
+  branchNaming: agent/{issue}-{run}
+  soak:
+    test: 5m
+    main: 5m
+  autoMerge:
+    mode: off
+    targets: []
+ci:
+  template: app-ci-node-app
+  workflowName: CI
+release:
+  versionSource: git-tag
+audit:
+  cronSlot: 3
+crons:
+  audit: off
+  auditClose: off
+  cleanupArtifacts: off
+  reconcileBotPrRuns: 23 * * * *
+  promote: 41 * * * *
+  syncStages: off
+constitution:
+  entry: AGENTS.md
+  docs:
+    - ARCHITECTURE.md
