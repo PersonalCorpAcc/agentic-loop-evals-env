@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/belt/retry-pending/release-stale-pending.sh. Profile digest: 9065062d2df5. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/belt/retry-pending/release-stale-pending.sh. Profile digest: 011233370cbd. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Hand to a person an issue that still says its pull request is pending when that pull request
 # closed long ago (FR-141). The belt runs this on every pass.
