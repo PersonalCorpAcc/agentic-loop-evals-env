@@ -18,8 +18,8 @@ Move forward only when a phase returns its required result. On a hard failure, f
 
 Input: `$ARGUMENTS`
 
-<!-- HARNESS-OPTIMISATION-MEMORY-START -->
-<!-- HARNESS-OPTIMISATION-MEMORY-END -->
+<!-- KIT-OPTIMISATION-MEMORY-START -->
+<!-- KIT-OPTIMISATION-MEMORY-END -->
 
 ## Guarantees
 
@@ -36,12 +36,11 @@ START_HEAD="$(git rev-parse HEAD)"
 ```
 
 - In unattended mode, the remaining text, or the readable file it names, is the input. Never fetch a work item in this mode.
-- Otherwise, for a work-item URL or issue key with a configured backlog platform, load `@userstory` and fetch the work item.
 - Otherwise, use the remaining text as the direct feature description.
 - Preserve title, description, work-item reference, and acceptance criteria as `{resolved_input}`.
 - Derive `{slug}` and classify scope as `focused`, `standard`, or `complex`.
 
-**Refined-issue detection:** After resolving input, check whether `{resolved_input}` already contains structured acceptance criteria (e.g. "## Acceptance criteria", "### Scenario:", Gherkin blocks), affected artifacts, and design decisions. If it does, set `{refined}` to `true` and skip Phases 2-3 (Explore and Propose). Go directly to Phase 4 (Apply). The issue content IS the proposal; create a minimal OpenSpec change (tasks.md only, `skip_specs: true` in `.openspec.yaml`) directly from the issue's acceptance criteria and affected artifacts.
+**Refined-issue detection:** After resolving input, check whether `{resolved_input}` already contains structured acceptance criteria (e.g. "## Acceptance criteria", "### Scenario:", Gherkin blocks), affected artifacts, and design decisions. If it does, set `{refined}` to `true` and skip Phase 2 (Explore). Phase 3 still runs: the issue content is the proposal, and `plan-propose` turns it into tasks that carry their worker annotations, which `plan-implement` needs to run them in waves.
 
 ## Phase 0b: Preconditions (unattended mode)
 
@@ -51,9 +50,9 @@ Check these before writing any file, and stop with the named reason when one fai
 command -v openspec >/dev/null || echo "missing-tool: openspec"
 git rev-parse HEAD >/dev/null || echo "state-inconsistent: HEAD does not resolve"
 if ! git config user.name >/dev/null || ! git config user.email >/dev/null; then
-  if [ -n "${HARNESS_GIT_IDENTITY:-}" ]; then
-    git config user.name "${HARNESS_GIT_IDENTITY%% <*}"
-    git config user.email "$(printf '%s' "$HARNESS_GIT_IDENTITY" | sed -n 's/.*<\(.*\)>.*/\1/p')"
+  if [ -n "${KIT_GIT_IDENTITY:-}" ]; then
+    git config user.name "${KIT_GIT_IDENTITY%% <*}"
+    git config user.email "$(printf '%s' "$KIT_GIT_IDENTITY" | sed -n 's/.*<\(.*\)>.*/\1/p')"
   else
     echo "identity-missing"
   fi
@@ -76,9 +75,7 @@ Tick `explore` when `plan-explore` returns its findings handoff.
 
 ## Phase 3: Propose
 
-**Skip if `{refined}` is `true`.** Instead, create a minimal OpenSpec change directly: run `openspec new change "{change-id}"`, write `tasks.md` from the issue's acceptance criteria (one task per criterion or artifact group), create `.openspec.yaml` with `skip_specs: true` (the issue already has the spec content), and commit it as the proposal below does, file by file.
-
-Load `plan-propose` in autonomous mode with `{resolved_input}`, `EXPLORATION_BRIEF`, and `scope_classification`.
+Load `plan-propose` in autonomous mode with `{resolved_input}`, `EXPLORATION_BRIEF`, and `scope_classification`. When `{refined}` is `true`, also pass `refined: true`: it takes the issue as the proposal instead of generating specs, and still annotates every task with its worker, `depends_on` and `touches`. Never write `tasks.md` here yourself: tasks without annotations have no worker to run them.
 
 Confirm its change directory and actionable `tasks.md` exist. In interactive modes, rename `$BRANCH` when the canonical change slug differs from `{slug}`; in unattended mode never rename anything. Then commit the proposal, staging each file the listing names (a directory would also stage another party's edits beneath it):
 
