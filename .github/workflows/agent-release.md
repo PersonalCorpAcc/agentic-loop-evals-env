@@ -1,5 +1,5 @@
 ---
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/agent-release.md. Profile digest: fe5aeb932988. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/agent-release.md. Profile digest: 2d0f9b9e0d51. Update with `software-factory update --force`; consumer edits may be overwritten.
 env:
   GIT_AUTHOR_NAME: "personalcorpacc-agentic-loop[bot]"
   GIT_AUTHOR_EMAIL: "personalcorpacc-agentic-loop[bot]@users.noreply.github.com"
