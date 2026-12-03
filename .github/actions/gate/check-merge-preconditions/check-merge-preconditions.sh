@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/check-merge-preconditions/check-merge-preconditions.sh. Profile digest: 2d0f9b9e0d51. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/check-merge-preconditions/check-merge-preconditions.sh. Profile digest: b8e446e1a62c. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # What the forge says about this pull request before anything tries to merge it (FR-068).
 #
