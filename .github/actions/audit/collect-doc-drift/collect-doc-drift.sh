@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/collect-doc-drift/collect-doc-drift.sh. Profile digest: fe5aeb932988. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/collect-doc-drift/collect-doc-drift.sh. Profile digest: 2d0f9b9e0d51. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The documentation audit's facts, computed before its agent starts (feature 009 FR-028).
 #
