@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/incomplete/classify-incomplete.sh. Profile digest: b8e446e1a62c. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/incomplete/classify-incomplete.sh. Profile digest: a330078fabbf. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Why a worker's run ended without an outcome, as far as the run can tell (FR-087, FR-113).
 # Shared by implement and refine, whose incomplete jobs decide what to do with the answer.
