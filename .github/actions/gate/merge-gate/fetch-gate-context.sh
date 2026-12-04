@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/fetch-gate-context.sh. Profile digest: b8e446e1a62c. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/fetch-gate-context.sh. Profile digest: a330078fabbf. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Everything the gate's agent reads about the pull request, written before it starts: the
 # diff, the pull request, what the head is missing from its base (FR-068), and the failing
