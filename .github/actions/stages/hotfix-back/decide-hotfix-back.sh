@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/stages/hotfix-back/decide-hotfix-back.sh. Profile digest: b8e446e1a62c. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/stages/hotfix-back/decide-hotfix-back.sh. Profile digest: a330078fabbf. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Is this merge a hotfix on a release branch that must be carried back to the trunk? (FR-055)
 #
