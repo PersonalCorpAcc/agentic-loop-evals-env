@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/stages/stage-merge/promotion-superseded.sh. Profile digest: b8e446e1a62c. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/stages/stage-merge/promotion-superseded.sh. Profile digest: a330078fabbf. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Was a promotion that closed unmerged already stale? Writes `superseded=true|false`.
 #
